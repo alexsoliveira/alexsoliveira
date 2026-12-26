@@ -122,6 +122,6 @@ Pipeline de Pull, otimização e avaliação automatizada de prompts utilizando 
 
 ## 🤝 Vamos conectar?
 
-* LinkedIn: https://linkedin.com/in/alexsoliveira
+* LinkedIn: https://www.linkedin.com/in/alex-s-a-oliveira/)
 * GitHub: https://github.com/alexsoliveira
 
